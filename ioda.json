@@ -1,1 +1,1 @@
-{"source": "IODA (Georgia Tech Internet Outage Detection and Analysis)", "updatedAt": 1796544448, "window": "last 24 hours", "states": {"Nagaland": {"status": "outage", "events": [{"src": "bgp", "from": 1796329800, "until": null, "score": 5995.8}]}}}
+{"source": "IODA (Georgia Tech Internet Outage Detection and Analysis)", "updatedAt": 1796633692, "window": "last 24 hours", "states": {"Nagaland": {"status": "outage", "events": [{"src": "bgp", "from": 1796329800, "until": null, "score": 8488.6}]}}}
